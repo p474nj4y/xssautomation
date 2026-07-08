@@ -23,7 +23,7 @@ A simple Bash automation script for **XSS reconnaissance** that chains together 
 Target Domain
       │
       ▼
- Subfinder
+  Subfinder
       │
       ▼
  Assetfinder
